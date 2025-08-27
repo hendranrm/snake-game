@@ -45,4 +45,10 @@ class Snake:
         if self.parts_of_snake[0].heading() != 90:
             self.parts_of_snake[0].setheading(270)
         
-    
+    def add_length(self):
+        snake = Turtle()
+        snake.color("white")
+        snake.shape("square")
+        snake.penup()
+        snake.goto(self.parts_of_snake[-1].position())
+        self.parts_of_snake.append(snake)
